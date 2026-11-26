@@ -40,4 +40,4 @@ No es necesario instalar dependencias externas. Los resultados de los datos simu
 ## Documentación
 
 - `RENDIMIENTO.md`: análisis de complejidad, mediciones y optimización de los algoritmos.
-- `bitacora.md`: registro del proceso de desarrollo y las dificultades encontradas.
+- `bitacora.md`: registro del proceso de desarrollo, las dificultades encontradas y resueltas. 

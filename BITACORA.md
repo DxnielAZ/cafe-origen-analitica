@@ -56,4 +56,4 @@ Conté con el apoyo de ChatGPT durante gran parte del proyecto. Desarrollamos el
 
 Reconozco que no habría podido completar todo el proyecto de manera autónoma con los conocimientos que tengo actualmente. Todavía tengo dificultades y necesito reforzar muchos de los temas trabajados con respecto a JS.
 
-Este proyecto me permitió identificar mi debilidad frente a la lopgica de JS, no solo a eso sino mas bien a la complejidad de digerir un lenguauje tan tecnico viniendo desde conocimiento 0 y reconocer los conocimientos que debo seguir practicando para mejorar como desarrollador de software y lograr una mayor autonomía en futuros proyectos.
+Este proyecto me permitió identificar mi debilidad frente a la lopgica de JS, no solo a eso sino mas bien a la complejidad de digerir un lenguauje tan tecnico viniendo desde conocimiento 0 y reconocer los conocimientos que debo seguir practicando para mejorar como desarrollador de software y lograr una mayor autonomía en futuros proyectos ya sea en JS o en diferentes lenguajes.

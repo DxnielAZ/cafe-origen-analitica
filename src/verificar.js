@@ -37,3 +37,6 @@ function ventaMayorSeguro(arr) {
 function ticketPromedioSeguro(arr) {
   return require("./analitica").ticketPromedio(arr);
 }
+
+
+
