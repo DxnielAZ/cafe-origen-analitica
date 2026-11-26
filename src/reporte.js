@@ -8,7 +8,7 @@ const {
 const { catalogo, comboRegalo } = require("./catalogo");
 const {
   productoEstrellaPorCiudad, primerClienteUnico, mejorSemana, parMasCercano
-} = require("./analisisAvanzado");
+} = require("./analisis-v2");
 const { ventasDiarias } = require("./temporada");
 
 const argumento = Number(process.argv[2]);
